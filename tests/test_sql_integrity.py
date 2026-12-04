@@ -5,7 +5,7 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-DATA_ROOT = Path(r"f:\resume\ecommerce-sql-powerbi-analytics\data")
+DATA_ROOT = Path(r"f:\resume\BA\ecommerce-sql-powerbi-analytics\data")
 
 
 @pytest.fixture(scope="module")
